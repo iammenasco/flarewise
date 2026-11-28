@@ -1,0 +1,30 @@
+{
+  "id": "built-buff-protein-bar",
+  "name": "Built Buff protein bars",
+  "categoryFolder": "high-protein",
+  "crohnsScore": 7.2,
+  "safetyTier": "remission-road",
+  "mealTypes": [
+    "snack"
+  ],
+  "region": "American",
+  "costTier": 2,
+  "convenienceScore": 5,
+  "prepMethod": [
+    "ready-to-eat"
+  ],
+  "fiberGramsPerServing": 1,
+  "lactoseSafe": false,
+  "citrusFree": true,
+  "tags": [
+    "high-protein",
+    "protein-bar",
+    "sweet"
+  ],
+  "searchKeywords": [
+    "built buff",
+    "protein bar"
+  ],
+  "whyItWorks": "High protein snack, but processed ingredients and potential dairy/sugar content make it better for careful days rather than a full flare.",
+  "prepOrOrderInstructions": "Ready to eat."
+}
